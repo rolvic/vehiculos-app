@@ -1,0 +1,11 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '--build-arg'
+      - 'VITE_API_URL=https://vehiculos-backend-293701890740.us-central1.run.app/api'
+      - '-t'
+      - 'us-central1-docker.pkg.dev/$PROJECT_ID/vehiculos-repo/vehiculos-frontend:latest'
+      - '.'
+images:
+  - 'us-central1-docker.pkg.dev/$PROJECT_ID/vehiculos-repo/vehiculos-frontend:latest'
